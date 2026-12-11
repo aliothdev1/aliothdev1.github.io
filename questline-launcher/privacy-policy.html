@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0b1326">
-  <meta name="description" content="Chính sách quyền riêng tư và điều khoản sử dụng của Questline Launcher cho Android. Questline Launcher Privacy Policy and Terms of Use.">
+  <meta name="description" content="Questline Launcher for Android: Privacy Policy and Terms of Use.">
   <title>Privacy Policy &amp; Terms of Use | Questline Launcher</title>
   <style>
     :root {
@@ -66,6 +66,7 @@
       background: var(--gold);
       box-shadow: 2px 2px 0 #6c4f00;
     }
+    [hidden] { display: none !important; }
     .languages { display: flex; flex-wrap: wrap; gap: .5rem; }
     .languages button {
       display: inline-flex;
@@ -163,7 +164,6 @@
       padding: .3rem .2rem;
     }
     .documents { min-width: 0; }
-    .document + .document { margin-top: 1.6rem; }
     .document > header, .document > section { padding: clamp(1rem, 3vw, 1.8rem); }
     .document > header {
       background: var(--inset);
@@ -215,7 +215,9 @@
   <header class="masthead">
     <div class="shell">
       <p class="brand">Questline Launcher</p>
-      <nav class="languages" aria-label="Language / Ngôn ngữ">
+      <!-- TEMPORARY: Vietnamese is hidden, like in the app. To bring it back, remove "hidden" here and on the two
+           document headers, and set SHOW_VIETNAMESE to true in the script. Keep both texts in sync meanwhile. -->
+      <nav class="languages" aria-label="Language" hidden>
         <button type="button" data-set-lang="en" lang="en" aria-pressed="true">English</button>
         <button type="button" data-set-lang="vi" lang="vi" aria-pressed="false">Tiếng Việt</button>
       </nav>
@@ -227,13 +229,13 @@
       <div>
         <h1 data-l="vi" lang="vi">Chính sách quyền riêng tư &amp; Điều khoản</h1>
         <h1 data-l="en" lang="en">Privacy Policy &amp; Terms of Use</h1>
-        <p class="stamp"><span data-l="vi" lang="vi">Cập nhật</span><span data-l="en" lang="en">Last updated</span> <time datetime="2026-11-22">2026-11-22</time></p>
+        <p class="stamp"><span data-l="vi" lang="vi">Cập nhật</span><span data-l="en" lang="en">Last updated</span> <time datetime="2026-12-03">2026-12-03</time></p>
       </div>
       <div class="crest" aria-hidden="true"></div>
     </header>
 
     <div class="layout">
-      <nav class="index" aria-label="Contents / Mục lục">
+      <nav class="index" aria-label="Contents">
         <h2><span data-l="vi" lang="vi">Mục lục</span><span data-l="en" lang="en">Contents</span></h2>
         <ul data-l="vi" lang="vi">
           <li><a href="#privacy-vi">Quyền riêng tư</a></li>
@@ -249,7 +251,7 @@
 
       <div class="documents">
         <article class="document" id="vi" lang="vi" data-l="vi" aria-labelledby="title-vi">
-          <header><h2 id="title-vi">Tiếng Việt</h2></header>
+          <header hidden><h2 id="title-vi">Tiếng Việt</h2></header>
 
           <section id="privacy-vi">
             <h2>Chính sách quyền riêng tư</h2>
@@ -263,15 +265,15 @@
               </div>
               <div>
                 <dt>Mức sử dụng và trạng thái thiết bị</dt>
-                <dd>Khi bạn cấp quyền Truy cập mức sử dụng, Questline Launcher đọc lịch sử mở ứng dụng và thời điểm màn hình hoạt động để tính thời lượng sử dụng, cập nhật nhiệm vụ và giới hạn ứng dụng, và ước tính thời gian nghỉ để tính thưởng trong game. Ứng dụng cũng đọc mức pin, trạng thái sạc, dung lượng bộ nhớ và bộ nhớ lưu trữ, cùng thời điểm báo thức kế tiếp để hiển thị trạng thái thiết bị.</dd>
+                <dd>Khi bạn cấp quyền Truy cập mức sử dụng, Questline Launcher đọc thông tin về các ứng dụng bạn dùng, thời lượng sử dụng và thời điểm màn hình hoạt động, kể cả khi ứng dụng đã đóng hoặc không được sử dụng. Thông tin này dùng để theo dõi nhiệm vụ giới hạn và tập trung cùng giới hạn ứng dụng, hiển thị thống kê sử dụng, ưu tiên các ứng dụng thường dùng và ước tính thời gian nghỉ để tính thưởng trong game. Lịch sử sử dụng được xử lý trên thiết bị và không được chia sẻ với bên thứ ba. Tiến độ đo từ lịch sử này được lưu cùng nhiệm vụ và có thể nằm trong bản sao lưu bạn tạo. Ứng dụng cũng đọc mức pin, trạng thái sạc, dung lượng bộ nhớ và bộ nhớ lưu trữ, cùng thời điểm báo thức kế tiếp để hiển thị trạng thái thiết bị.</dd>
               </div>
               <div>
                 <dt>Danh bạ và lịch</dt>
-                <dd>Khi bạn cấp quyền tương ứng, Questline Launcher đọc tên và số điện thoại để hiển thị danh bạ, và đọc tiêu đề, thời gian, trạng thái cả ngày và địa điểm của sự kiện để hiển thị lịch. Khi bạn chọn gọi, nhắn tin hoặc mở một sự kiện, Android chuyển số điện thoại hoặc mã sự kiện cần thiết cho ứng dụng xử lý thao tác đó.</dd>
+                <dd>Khi bạn cấp quyền tương ứng, Questline Launcher đọc tên và số điện thoại để hiển thị danh bạ, và đọc tiêu đề, thời gian, trạng thái cả ngày và địa điểm của sự kiện để hiển thị lịch. Khi bạn chọn gọi, nhắn tin hoặc mở một sự kiện, Android chuyển số điện thoại hoặc mã sự kiện cần thiết cho ứng dụng xử lý thao tác đó. Danh bạ và sự kiện lịch được xử lý trên thiết bị, không được Questline Launcher lưu lại và không được chia sẻ với bên thứ ba.</dd>
               </div>
               <div>
                 <dt>Thông báo và nội dung đang phát</dt>
-                <dd>Khi bạn bật quyền Truy cập thông báo, Questline Launcher có thể đọc ứng dụng gửi, thời điểm, tiêu đề và nội dung thông báo mà Android cung cấp, kể cả nội dung thư hoặc tin nhắn xuất hiện trong thông báo. Dữ liệu này được giữ trong bộ nhớ để hiển thị thông báo và chỉ báo thư, tin nhắn. Ứng dụng cũng dùng thông tin phiên phát, như tên bài, nghệ sĩ và trạng thái phát, để hiển thị và điều khiển nội dung đang phát.</dd>
+                <dd>Khi bạn bật quyền Truy cập thông báo, Questline Launcher có thể đọc ứng dụng gửi, thời điểm, tiêu đề và nội dung thông báo mà Android cung cấp, kể cả nội dung thư hoặc tin nhắn xuất hiện trong thông báo, ngay cả khi ứng dụng đã đóng hoặc không được sử dụng. Dữ liệu này được giữ trong bộ nhớ để hiển thị thông báo và chỉ báo thư, tin nhắn. Nội dung thông báo không được lưu và không rời khỏi thiết bị. Ứng dụng cũng dùng thông tin phiên phát, như tên bài, nghệ sĩ và trạng thái phát, để hiển thị và điều khiển nội dung đang phát.</dd>
               </div>
               <div>
                 <dt>Hồ sơ và tiến trình</dt>
@@ -308,8 +310,8 @@
           </section>
         </article>
 
-        <article class="document" id="en" lang="en" data-l="en" aria-labelledby="title-en">
-          <header><h2 id="title-en">English</h2></header>
+        <article class="document" id="en" lang="en" data-l="en" aria-label="Privacy Policy and Terms of Use">
+          <header hidden><h2 id="title-en">English</h2></header>
 
           <section id="privacy-en">
             <h2>Privacy Policy</h2>
@@ -323,15 +325,15 @@
               </div>
               <div>
                 <dt>App usage and device status</dt>
-                <dd>With Usage access, Questline Launcher reads app activity and screen activity times to calculate usage duration, update quests and app usage limits, and estimate periods of rest for in-game rewards. It also reads battery level, charging status, memory and storage usage, and the next alarm time to display device status.</dd>
+                <dd>With Usage access, Questline Launcher reads which apps you use, for how long, and screen activity times, even when the app is closed or not in use. It uses this to track limit and focus quests and app usage limits, show your app usage stats, list your most used apps first, and estimate periods of rest for in-game rewards. Your usage history is processed on your device and is never shared with third parties. Progress measured from it is saved with your quests and can be included in a backup you create. The app also reads battery level, charging status, memory and storage usage, and the next alarm time to display device status.</dd>
               </div>
               <div>
                 <dt>Contacts and calendar</dt>
-                <dd>With the relevant permission, Questline Launcher reads names and phone numbers to show your contacts, and event titles, times, all-day status, and locations to show your calendar. When you choose to call, text, or open a calendar event, Android passes the phone number or event identifier to the app that handles the action.</dd>
+                <dd>With the relevant permission, Questline Launcher reads names and phone numbers to show your contacts, and event titles, times, all-day status, and locations to show your calendar. When you choose to call, text, or open a calendar event, Android passes the phone number or event identifier to the app that handles the action. Contacts and calendar events are processed on your device, are not saved by Questline Launcher, and are never shared with third parties.</dd>
               </div>
               <div>
                 <dt>Notifications and playback</dt>
-                <dd>With Notification access, Questline Launcher may read the originating app, time, title, and text provided by Android, including email or message content shown in notifications. This information is held in memory to display notifications and mail and message indicators. The launcher also uses media session information such as track title, artist, and playback status to display and control playback.</dd>
+                <dd>With Notification access, Questline Launcher may read the originating app, time, title, and text provided by Android, including email or message content shown in notifications, even when the app is closed or not in use. This information is held in memory to display notifications and mail and message indicators. Notification content is not saved and never leaves your device. The launcher also uses media session information such as track title, artist, and playback status to display and control playback.</dd>
               </div>
               <div>
                 <dt>Profile and progress</dt>
@@ -380,8 +382,9 @@
     (function () {
       var root = document.documentElement;
       var buttons = document.querySelectorAll("[data-set-lang]");
+      var SHOW_VIETNAMESE = false; // TEMPORARY: ignores ?lang=vi, #…-vi links and a saved choice
       function setLang(lang, save) {
-        if (lang !== "vi") lang = "en";
+        if (!SHOW_VIETNAMESE || lang !== "vi") lang = "en";
         root.setAttribute("data-lang", lang);
         root.setAttribute("lang", lang);
         buttons.forEach(function (b) {
